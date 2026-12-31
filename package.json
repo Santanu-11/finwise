@@ -6,40 +6,64 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "vercel-build": "npm run db:migrate && next build",
+    "typecheck": "tsc --noEmit",
     "lint": "eslint",
-    "seed:demo": "node --loader ts-node/esm scripts/seedDemoUser.ts"
+    "seed:demo": "tsx --env-file-if-exists=.env.local scripts/seedDemoUser.ts",
+    "test": "vitest run",
+    "eval": "tsx --env-file-if-exists=.env.local evals/run.ts",
+    "ml:compare": "tsx --env-file-if-exists=.env.local ml/compare.ts",
+    "test:e2e": "next build && playwright test",
+    "load": "next build && tsx tests/load/run.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx --env-file-if-exists=.env.local scripts/migrate.ts"
   },
   "dependencies": {
-    "@google/generative-ai": "^0.24.1",
-    "@types/bcrypt": "^6.0.0",
-    "autoprefixer": "^10.4.21",
-    "axios": "^1.13.2",
+    "@google/genai": "^3.12.0",
+    "@neondatabase/serverless": "^1.2.2",
     "bcrypt": "^6.0.0",
-    "chart.js": "^4.5.1",
-    "framer-motion": "^12.23.24",
-    "html2canvas": "^1.4.1",
-    "jspdf": "^3.0.3",
-    "mongoose": "^8.19.3",
-    "next": "^16.2.6",
-    "next-auth": "^4.24.13",
-    "nodemailer": "^7.0.10",
-    "papaparse": "^5.5.3",
-    "postcss": "^8.5.6",
-    "react": "^19.2.0",
-    "react-chartjs-2": "^5.3.1",
-    "react-dom": "^19.2.0",
-    "zod": "^4.1.12"
+    "drizzle-orm": "^0.45.4",
+    "framer-motion": "^12.43.0",
+    "html2canvas-pro": "^2.7.0",
+    "jspdf": "^4.2.1",
+    "next": "^16.5.3",
+    "next-auth": "^4.24.15",
+    "nodemailer": "^11.4.1",
+    "papaparse": "^5.7.2",
+    "pg": "^8.23.1",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.1.16",
-    "@types/node": "^20",
-    "@types/papaparse": "^5.5.0",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.0.1",
-    "tailwindcss": "^4.1.16",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^22.20.8",
+    "@types/nodemailer": "^8.0.2",
+    "@types/papaparse": "^5.5.3",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "drizzle-kit": "^0.31.11",
+    "embedded-postgres": "^17.12.0-beta.19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "next-auth": {
+      "nodemailer": "$nodemailer"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    }
   }
 }

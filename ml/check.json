@@ -1,0 +1,242 @@
+[
+ {
+  "text": "UPI/DR/123456789012/SRI BALAJI MEDICALS/HDFC/sribalaji@ybl/Payment",
+  "category": "Health",
+  "confidence": 0.9962
+ },
+ {
+  "text": "Haldiram's",
+  "category": "Food",
+  "confidence": 0.9337
+ },
+ {
+  "text": "auto",
+  "category": "Transport",
+  "confidence": 0.9696
+ },
+ {
+  "text": "चाय",
+  "category": "Food",
+  "confidence": 0.4175
+ },
+ {
+  "text": "",
+  "category": "Food",
+  "confidence": 0.4175
+ },
+ {
+  "text": "Café Coffee Day",
+  "category": "Food",
+  "confidence": 0.9998
+ },
+ {
+  "text": "UPI/RAHUL SHARMA/x",
+  "category": "Other",
+  "confidence": 0.8452
+ },
+ {
+  "text": "Uber trip 24-12",
+  "category": "Travel",
+  "confidence": 0.4369
+ },
+ {
+  "text": "IMPS-529956417648-Sanjay Medical and General Store-BARB",
+  "category": "Health",
+  "confidence": 0.9392
+ },
+ {
+  "text": "Paid to Runwal Elegante Public Parking",
+  "category": "Transport",
+  "confidence": 0.7721
+ },
+ {
+  "text": "UPI/DR/011788783777/ARABIAN BAKERS/YESB/arabianbakers@ybl/Payment",
+  "category": "Food",
+  "confidence": 0.9897
+ },
+ {
+  "text": "Cross Word",
+  "category": "Shopping",
+  "confidence": 0.5035
+ },
+ {
+  "text": "UPI/228192242481/Hesaraghatta Primary Health Centre/harpreet.867@paytm/YESB",
+  "category": "Health",
+  "confidence": 0.9715
+ },
+ {
+  "text": "Panchshila Service Station",
+  "category": "Transport",
+  "confidence": 0.7737
+ },
+ {
+  "text": "POS 625224XXXXXX0600 VARSOO DELHI",
+  "category": "Food",
+  "confidence": 0.3472
+ },
+ {
+  "text": "UPI-PARINAY-parinay@okicici-IDFC0578625-323477362868-UPI",
+  "category": "Food",
+  "confidence": 0.6692
+ },
+ {
+  "text": "POS 793461XXXXXX9650 JATINDAS SPORTING CLUB KOLKATA",
+  "category": "Entertainment",
+  "confidence": 0.4763
+ },
+ {
+  "text": "UPI/572399589933/Sagar Stationery/ravi.612@okaxis/AXIS",
+  "category": "Shopping",
+  "confidence": 0.8991
+ },
+ {
+  "text": "UPI/326659990336/Strips And Solids/gurpreet.036@okaxis/PUNB",
+  "category": "Shopping",
+  "confidence": 0.439
+ },
+ {
+  "text": "UPI/DR/742463299159/C. KRISHNIAH CHETTY /SBI/krishniahchettyson@okaxis/Payment",
+  "category": "Food",
+  "confidence": 0.3885
+ },
+ {
+  "text": "UPI-FLORIAN HUREL HAIR COUTUR-florianhurelhairco@ybl-KOTAK0468295-789469871085-UPI",
+  "category": "Other",
+  "confidence": 0.4109
+ },
+ {
+  "text": "UPI-SHIVADURGA NAGAR COMMUNIT-shivadurganagarcom@okicici-IDFC0502729-432822363521-UPI",
+  "category": "Health",
+  "confidence": 0.7721
+ },
+ {
+  "text": "IMPS-693010984773-Dr Rupesh Shah Killol Children Hospital-SBI",
+  "category": "Health",
+  "confidence": 0.9984
+ },
+ {
+  "text": "UPI/DR/139858266323/SKS HOSPITAL/UTIB/skshospital@ybl/Payment",
+  "category": "Health",
+  "confidence": 0.9996
+ },
+ {
+  "text": "UPI/DR/604633130731/WOOFS & MEOWS/SBI/woofsmeows@ybl/Payment",
+  "category": "Shopping",
+  "confidence": 0.5335
+ },
+ {
+  "text": "UPI/174708621715/TYD/amit.764@okicici/ICICI",
+  "category": "Food",
+  "confidence": 0.5811
+ },
+ {
+  "text": "SREE SUBHAM ELECTRICALS",
+  "category": "Shopping",
+  "confidence": 0.9675
+ },
+ {
+  "text": "Digvijay Machine Tools and Hardware",
+  "category": "Shopping",
+  "confidence": 0.982
+ },
+ {
+  "text": "POS 272997XXXXXX6668 PUMA MUMBAI",
+  "category": "Food",
+  "confidence": 0.2861
+ },
+ {
+  "text": "Paid to vineta bhal",
+  "category": "Food",
+  "confidence": 0.4062
+ },
+ {
+  "text": "IMPS-117247656881-Touch-UTIB",
+  "category": "Shopping",
+  "confidence": 0.5303
+ },
+ {
+  "text": "Paid to Maven Kitchen",
+  "category": "Food",
+  "confidence": 0.969
+ },
+ {
+  "text": "IMPS-969807821688-Bäcker & Charlie-PUNB",
+  "category": "Food",
+  "confidence": 0.4327
+ },
+ {
+  "text": "REAL LEATHER EUROPEAN SHOES",
+  "category": "Shopping",
+  "confidence": 0.9492
+ },
+ {
+  "text": "POS 658904XXXXXX0069 DREAMS MOBILE WORLD KOLKATA",
+  "category": "Shopping",
+  "confidence": 0.9261
+ },
+ {
+  "text": "WPS AEROCITY",
+  "category": "Food",
+  "confidence": 0.2751
+ },
+ {
+  "text": "Paid to Baba Jaswant Dental College",
+  "category": "Education",
+  "confidence": 0.6889
+ },
+ {
+  "text": "DENTO WORLD",
+  "category": "Health",
+  "confidence": 0.6216
+ },
+ {
+  "text": "UPI/768606353714/Monte Shoppe/sanjay.531@okhdfcbank/YESB",
+  "category": "Shopping",
+  "confidence": 0.7527
+ },
+ {
+  "text": "V Care Hospital and Icu",
+  "category": "Health",
+  "confidence": 0.9998
+ },
+ {
+  "text": "UPI/912063999506/Famphy Clinic/ravi.304@paytm/YESB",
+  "category": "Health",
+  "confidence": 0.9947
+ },
+ {
+  "text": "UPI/DR/988249685280/SIVANANDA REHABILITA/HDFC/sivanandarehabilit@paytm/Payment",
+  "category": "Health",
+  "confidence": 0.8912
+ },
+ {
+  "text": "UPI-SHIVA TOURIST DHABA-shivatouristdhaba@oksbi-KOTAK0564354-633983999863-UPI",
+  "category": "Travel",
+  "confidence": 0.5003
+ },
+ {
+  "text": "UPI/580693219103/Harpreet Child Care Centre/karan.737@oksbi/HDFC",
+  "category": "Health",
+  "confidence": 0.9389
+ },
+ {
+  "text": "UPI-GM TIME CENTER WATCH REPA-gmtimecenterwatchr@paytm-BARB0845833-650381484701-UPI",
+  "category": "Shopping",
+  "confidence": 0.8982
+ },
+ {
+  "text": "UPI/060345915169/Brew Brothers/pooja.282@okaxis/IDFC",
+  "category": "Food",
+  "confidence": 0.8437
+ },
+ {
+  "text": "UPI/526934365667/Nagaland's Kitchen/rohan.555@ibl/AXIS",
+  "category": "Food",
+  "confidence": 0.8601
+ },
+ {
+  "text": "Barikha Fashions",
+  "category": "Shopping",
+  "confidence": 0.8088
+ }
+]

@@ -1,0 +1,119 @@
+{
+ "learnedFrom": 48682,
+ "C": 3,
+ "threshold": 0.49,
+ "shops": {
+  "notes": 6085,
+  "model": {
+   "right": 0.8297452752670501,
+   "macroF1": 0.7949050444328427,
+   "suggests": 0.8489728841413311,
+   "rightWhenItSuggests": 0.902826171118854,
+   "msPerNote": 0.06794130583401858
+  },
+  "rules": {
+   "right": 0.44634346754313886,
+   "suggests": 0.4894001643385374,
+   "rightWhenItSuggests": 0.9120214909335125
+  },
+  "perCategory": {
+   "Food": {
+    "notes": 1538,
+    "found": 0.8680104031209362
+   },
+   "Groceries": {
+    "notes": 357,
+    "found": 0.7142857142857143
+   },
+   "Transport": {
+    "notes": 166,
+    "found": 0.7891566265060241
+   },
+   "Shopping": {
+    "notes": 1061,
+    "found": 0.7700282752120641
+   },
+   "Health": {
+    "notes": 1577,
+    "found": 0.9245402663284717
+   },
+   "Entertainment": {
+    "notes": 170,
+    "found": 0.5705882352941176
+   },
+   "Education": {
+    "notes": 647,
+    "found": 0.8670788253477589
+   },
+   "Travel": {
+    "notes": 270,
+    "found": 0.6407407407407407
+   },
+   "Other": {
+    "notes": 299,
+    "found": 0.7424749163879598
+   }
+  }
+ },
+ "public": {
+  "notes": 757,
+  "model": {
+   "right": 0.8996036988110965,
+   "macroF1": 0.9058370393203904,
+   "suggests": 0.9326287978863936,
+   "rightWhenItSuggests": 0.9305949008498584,
+   "msPerNote": 0.05647430515191962
+  },
+  "rules": {
+   "right": 0.8758256274768824,
+   "suggests": 0.9260237780713342,
+   "rightWhenItSuggests": 0.9457917261055635
+  },
+  "perCategory": {
+   "Food": {
+    "notes": 43,
+    "found": 0.8837209302325582
+   },
+   "Groceries": {
+    "notes": 43,
+    "found": 0.9302325581395349
+   },
+   "Transport": {
+    "notes": 43,
+    "found": 0.8604651162790697
+   },
+   "Bills": {
+    "notes": 43,
+    "found": 0.9302325581395349
+   },
+   "Rent": {
+    "notes": 36,
+    "found": 0.9166666666666666
+   },
+   "Shopping": {
+    "notes": 42,
+    "found": 0.7857142857142857
+   },
+   "Health": {
+    "notes": 80,
+    "found": 0.9125
+   },
+   "Entertainment": {
+    "notes": 41,
+    "found": 0.8536585365853658
+   },
+   "Education": {
+    "notes": 83,
+    "found": 0.9156626506024096
+   },
+   "Travel": {
+    "notes": 40,
+    "found": 0.85
+   },
+   "Other": {
+    "notes": 263,
+    "found": 0.9201520912547528
+   }
+  }
+ }
+}

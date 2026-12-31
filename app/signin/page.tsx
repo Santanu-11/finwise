@@ -1,139 +1,110 @@
 "use client";
 
-import { signIn, useSession } from "next-auth/react";
-import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useSession } from "next-auth/react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
+import AuthPage, { authLink, Field, Or } from "../components/AuthPage";
+import GoogleButton from "../components/GoogleButton";
+import Notice from "../components/Notice";
+import { accent, primary, secondary } from "../components/styles";
+import { messageOf, request } from "@/lib/client";
+import { NotVerifiedError, signInAsDemo, signInMessage, signInWithPassword } from "@/lib/signIn";
 
 export default function SignInPage() {
+  return (
+    <Suspense>
+      <SignInForm />
+    </Suspense>
+  );
+}
+
+function SignInForm() {
   const { status } = useSession();
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
+  // Google logins come back to this page with ?error=… when they fail.
+  const code = useSearchParams().get("error");
+  const [error, setError] = useState(code ? signInMessage(code) : "");
+  const [unconfirmed, setUnconfirmed] = useState(false);
+  const [info, setInfo] = useState("");
 
   useEffect(() => {
     if (status === "authenticated") router.push("/dashboard");
   }, [status, router]);
 
-  async function handleSignIn(e: React.FormEvent) {
-    e.preventDefault();
+  async function run(task: () => Promise<void>) {
     setLoading(true);
-    await signIn("credentials", {
-      email,
-      password,
-      callbackUrl: "/dashboard",
-    });
-    setLoading(false);
+    setError("");
+    setInfo("");
+    setUnconfirmed(false);
+    try {
+      await task();
+    } catch (err) {
+      setError(messageOf(err));
+      setUnconfirmed(err instanceof NotVerifiedError);
+    } finally {
+      setLoading(false);
+    }
   }
 
-return (
-    <main className="min-h-screen bg-slate-50 flex items-center justify-center px-4">
-      <div className="w-full max-w-md space-y-6">
-        {/* Header */}
-        <div className="text-center">
-          <h1 className="text-3xl font-bold text-slate-900">Welcome Back</h1>
-          <p className="mt-1 text-sm text-slate-500">
-            Sign in to access your FinWise dashboard
-          </p>
-        </div>
+  const login = (task: () => Promise<void>) =>
+    run(async () => {
+      await task();
+      router.push("/dashboard");
+    });
 
-        {/* Sign-In Form */}
-        <form
-          onSubmit={handleSignIn}
-          className="rounded-2xl border border-slate-200 bg-white/60 p-6 shadow-sm backdrop-blur-sm space-y-4 transition hover:shadow-md"
-        >
-          <div>
-            <label className="mb-1 block text-sm font-medium text-slate-700">
-              Email
-            </label>
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              required
-              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-700 shadow-sm transition focus:border-slate-400 focus:outline-none focus:ring-1 focus:ring-slate-300"
-              placeholder="you@example.com"
-            />
-          </div>
+  const resend = () =>
+    run(async () => {
+      await request("/api/auth/resend-verification", "POST", { email });
+      setInfo(`We've sent a new link to ${email}.`);
+    });
 
-          <div>
-            <label className="mb-1 block text-sm font-medium text-slate-700">
-              Password
-            </label>
-            <input
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              required
-              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-700 shadow-sm transition focus:border-slate-400 focus:outline-none focus:ring-1 focus:ring-slate-300"
-              placeholder="••••••••"
-            />
-          </div>
-
-          <button
-            type="submit"
-            disabled={loading}
-            className={`w-full rounded-xl px-5 py-2 text-sm font-semibold shadow-sm transition active:scale-95 ${
-              loading
-                ? "bg-slate-400 text-white cursor-not-allowed"
-                : "bg-slate-900 text-white hover:bg-slate-800"
-            }`}
-          >
-            {loading ? "Signing in…" : "Sign In"}
-          </button>
-
-          <div className="relative my-3">
-            <div className="absolute inset-0 flex items-center">
-              <div className="w-full border-t border-slate-200"></div>
-            </div>
-            <div className="relative flex justify-center text-xs uppercase">
-              <span className="bg-white/60 px-2 text-slate-500">or</span>
-            </div>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => signIn("google", { callbackUrl: "/dashboard" })}
-            className="w-full flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-100 active:scale-95"
-          >
-            <img
-              src="https://www.svgrepo.com/show/355037/google.svg"
-              alt="Google"
-              className="h-4 w-4"
-            />
-            Continue with Google
-          </button>
-          <button
-            type="button"
-            className=" w-full flex items-center justify-center gap-2 rounded-xl border bg-indigo-600 text-white hover:bg-indigo-700"
-            onClick={async () => {
-              const res = await fetch("/api/auth/demo", { method: "POST" });
-              const data = await res.json();
-              if (data.ok) {
-                await signIn("credentials", {
-                  email: data.demoEmail,
-                  password: data.demoPassword,
-                  callbackUrl: "/dashboard",
-                });
-              }
-            }}
-          >
-            Try Demo
-          </button>
-
-        </form>
-
-        {/* Footer */}
-        <p className="text-center text-sm text-slate-500">
+  return (
+    <AuthPage
+      title="Welcome Back"
+      intro="Sign in to access your FinWise dashboard"
+      footer={
+        <>
           Don’t have an account?{" "}
-          <a
-            href="/signup"
-            className="font-semibold text-slate-800 underline-offset-4 hover:underline"
-          >
+          <Link href="/signup" className={authLink}>
             Sign up
-          </a>
+          </Link>
+        </>
+      }
+    >
+      <form
+        className="space-y-4"
+        onSubmit={(e) => {
+          e.preventDefault();
+          login(() => signInWithPassword(email, password));
+        }}
+      >
+        {error && <Notice>{error}</Notice>}
+        {info && <Notice tone="success">{info}</Notice>}
+        {unconfirmed && (
+          <button type="button" disabled={loading} onClick={resend} className={`${secondary} w-full`}>
+            Send a new confirmation link
+          </button>
+        )}
+        <Field id="email" name="Email" type="email" autoComplete="email" placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} />
+        <Field id="password" name="Password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} />
+        <p className="text-right">
+          <Link href="/forgot-password" className={authLink}>
+            Forgot password?
+          </Link>
         </p>
-      </div>
-    </main>
+        <button type="submit" disabled={loading} className={`${primary} w-full`}>
+          {loading ? "Signing in…" : "Sign In"}
+        </button>
+      </form>
+      <Or />
+      <GoogleButton>Continue with Google</GoogleButton>
+      <button type="button" disabled={loading} className={`${accent} w-full`} onClick={() => login(signInAsDemo)}>
+        Try Demo
+      </button>
+    </AuthPage>
   );
 }

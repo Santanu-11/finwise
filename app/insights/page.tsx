@@ -1,193 +1,163 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { useSession } from "next-auth/react";
-import { useRouter } from "next/navigation";
-import html2canvas from "html2canvas";
-import jsPDF from "jspdf";
+import { useRef, useState } from "react";
+import Link from "next/link";
+import { motion } from "framer-motion";
+import Notice from "../components/Notice";
+import Page, { Loading } from "../components/Page";
+import { card, heading, input, primary, secondary, textLink } from "../components/styles";
+import Thinking from "../components/Thinking";
+import { useApi } from "../hooks/useApi";
+import { useSignedIn } from "../hooks/useAccount";
+import { messageOf, request } from "@/lib/client";
+import { monthKey, monthLabel, todayLocal } from "@/lib/dates";
+import { exportInsightsPdf } from "@/lib/exportPdf";
+import { fluid } from "@/lib/motion";
+import type { AnalysisResult, BudgetPlan, SpendingTotal } from "@/lib/types";
+
+type Analysis = { analysis: AnalysisResult; month: string };
+
+const LISTS: { key: Exclude<keyof AnalysisResult, "summary">; title: string }[] = [
+  { key: "observations", title: "Observations" },
+  { key: "savingsSuggestions", title: "Savings Suggestions" },
+  { key: "budgetAdvice", title: "Budget Advice" },
+];
 
 export default function InsightsPage() {
-  const { status } = useSession();
-  const router = useRouter();
-  const [expenses, setExpenses] = useState<any[]>([]);
-  const [ai, setAi] = useState<any>(null);
-  const [running, setRunning] = useState(false);
+  const { signedIn } = useSignedIn();
+  const { data, error: loadError } = useApi<{ spending: SpendingTotal[] }>("/api/spending", signedIn);
+  const budget = useApi<{ plan: BudgetPlan }>("/api/budget", signedIn);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [ai, setAi] = useState<Analysis | null>(null);
+  const [busy, setBusy] = useState<"analyze" | "pdf" | null>(null);
+  const [error, setError] = useState("");
   const ref = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    if (status === "unauthenticated") router.push("/");
-    if (status === "authenticated") load();
-  }, [status, router]);
+  const months = [...new Set((data?.spending ?? []).map((e) => monthKey(e.date)))].sort().reverse();
+  // This month if it has expenses, otherwise the latest month before it.
+  const thisMonth = todayLocal().slice(0, 7);
+  const month = picked ?? months.find((m) => m <= thisMonth) ?? months[0];
+  const plan = budget.data?.plan;
+  const missing = plan && [plan.monthlyIncome === null && "income", plan.limits.length === 0 && "budgets"].filter(Boolean);
 
-  async function load() {
-    const r = await fetch("/api/expenses");
-    const j = await r.json();
-    setExpenses(j.expenses || []);
+  async function run(kind: "analyze" | "pdf", task: () => Promise<void>) {
+    setBusy(kind);
+    setError("");
+    try {
+      await task();
+    } catch (err) {
+      setError(kind === "pdf" ? "The PDF couldn't be created. Please try again." : messageOf(err));
+    } finally {
+      setBusy(null);
+    }
   }
 
-  async function analyze() {
-    setRunning(true);
-    const r = await fetch("/api/ai-analysis", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ expenses }),
+  const analyze = () =>
+    run("analyze", async () => {
+      setAi(null);
+      setAi(await request<Analysis>("/api/ai-analysis", "POST", { month }));
     });
-    const j = await r.json();
-    setAi(j.analysis);
-    setRunning(false);
-  }
 
-  async function exportPDF() {
-    if (!ref.current) return;
-    const canvas = await html2canvas(ref.current);
-    const imgData = canvas.toDataURL("image/png");
-    const pdf = new jsPDF({ orientation: "p", unit: "pt", format: "a4" });
-    const pageWidth = pdf.internal.pageSize.getWidth();
-    const pageHeight = pdf.internal.pageSize.getHeight();
-    const scale = Math.min(pageWidth / canvas.width, pageHeight / canvas.height);
-    const imgW = canvas.width * scale;
-    const imgH = canvas.height * scale;
-    const x = (pageWidth - imgW) / 2;
-    pdf.addImage(imgData, "PNG", x, 20, imgW, imgH);
-    pdf.save("finwise-insights.pdf");
-  }
+  const exportPdf = () =>
+    run("pdf", async () => {
+      if (ref.current && ai) await exportInsightsPdf(ref.current, ai.month);
+    });
 
- return (
-    <main className="min-h-screen bg-slate-50">
-      <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 space-y-8">
-        {/* Header Section */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <div>
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              AI Insights
-            </h1>
-            <p className="text-sm text-slate-500">
-              Get intelligent summaries and savings suggestions based on your expenses.
-            </p>
-          </div>
-
-          <div className="flex flex-wrap gap-3">
-            <button
-              onClick={analyze}
-              disabled={running || expenses.length === 0}
-              className={`rounded-xl px-5 py-2 text-sm font-semibold shadow-sm transition active:scale-95 ${
-                running || expenses.length === 0
-                  ? "bg-slate-400 text-white cursor-not-allowed"
-                  : "bg-slate-900 text-white hover:bg-slate-800"
-              }`}
+  return (
+    <Page
+      title="AI Insights"
+      intro="Advice on one month, based on your spending, income, budgets and savings goals."
+      actions={
+        month && (
+          <div className="flex shrink-0 flex-wrap items-center gap-3">
+            <select
+              aria-label="Month to analyze"
+              value={month}
+              disabled={busy !== null}
+              onChange={(e) => {
+                setPicked(e.target.value);
+                setAi(null);
+                setError("");
+              }}
+              className={`${input} w-auto! rounded-full!`}
             >
-              {running ? (
-                <span className="flex items-center gap-2">
-                  <svg
-                    className="h-4 w-4 animate-spin text-white"
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                  >
-                    <circle
-                      className="opacity-25"
-                      cx="12"
-                      cy="12"
-                      r="10"
-                      stroke="currentColor"
-                      strokeWidth="4"
-                    />
-                    <path
-                      className="opacity-75"
-                      fill="currentColor"
-                      d="M4 12a8 8 0 018-8v8z"
-                    />
-                  </svg>
-                  Analyzing…
-                </span>
-              ) : (
-                "Analyze My Spending"
-              )}
+              {months.map((m) => (
+                <option key={m} value={m}>
+                  {monthLabel(m)}
+                </option>
+              ))}
+            </select>
+            <button onClick={analyze} disabled={busy !== null} className={primary}>
+              {busy === "analyze" ? "Analyzing…" : "Analyze My Spending"}
             </button>
-
-            <button
-              onClick={exportPDF}
-              disabled={!ai}
-              className={`rounded-xl px-5 py-2 text-sm font-semibold shadow-sm transition active:scale-95 ${
-                !ai
-                  ? "bg-slate-300 text-slate-600 cursor-not-allowed"
-                  : "border border-slate-300 bg-white text-slate-700 hover:bg-slate-100"
-              }`}
-            >
-              Export PDF
-            </button>
+            {ai && (
+              <button onClick={exportPdf} disabled={busy !== null} className={secondary}>
+                {busy === "pdf" ? "Exporting…" : "Export PDF"}
+              </button>
+            )}
           </div>
+        )
+      }
+    >
+      {(loadError || error) && <Notice>{loadError || error}</Notice>}
+      {!data && !loadError && <Loading text="Loading your expenses…" />}
+
+      {month && missing && missing.length > 0 && (
+        <Notice tone="info">
+          Add your {missing.join(" and ")} on the{" "}
+          <Link href="/budgets" className={textLink}>
+            Budgets page
+          </Link>{" "}
+          to get more specific advice.
+        </Notice>
+      )}
+
+      {data && data.spending.length === 0 && (
+        <div className={`${card} py-14! text-center`}>
+          <p className="wide text-2xl font-bold text-ink">No expenses yet</p>
+          <p className="mb-6 mt-1 text-lg text-muted">Add some on the dashboard, and the AI has something to work with.</p>
+          <Link href="/dashboard" className={primary}>
+            Go to Dashboard
+          </Link>
         </div>
+      )}
 
-        {/* Empty State */}
-        {expenses.length === 0 && (
-          <div className="rounded-2xl border border-slate-200 bg-white/60 p-10 text-center shadow-sm backdrop-blur-sm">
-            <p className="mb-2 text-lg font-medium text-slate-800">
-              No expenses yet 💸
-            </p>
-            <p className="mb-4 text-sm text-slate-500">
-              Add some expenses in your dashboard to unlock personalized AI insights.
-            </p>
-            <a
-              href="/dashboard"
-              className="inline-block rounded-xl bg-slate-900 px-5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800 active:scale-95"
+      {month && busy === "analyze" && <Thinking text={`Reading your totals for ${monthLabel(month)}. This can take up to a minute.`} />}
+      {month && !ai && busy !== "analyze" && (
+        <div className={`${card} py-14! text-center`}>
+          <p className="wide text-2xl font-bold text-ink">What stands out in {monthLabel(month)}?</p>
+          <p className="mx-auto mt-2 max-w-lg text-lg text-muted">
+            The AI only sees totals, your largest amounts, budgets and goals. Your notes and your name stay here.
+          </p>
+        </div>
+      )}
+
+      {ai && (
+        <div ref={ref} className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <motion.div className={`${card} col-span-full`} initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={fluid}>
+            <h2 className={`${heading} mb-3`}>Summary</h2>
+            <p className="max-w-3xl whitespace-pre-wrap text-xl leading-relaxed text-ink">{ai.analysis.summary}</p>
+          </motion.div>
+          {LISTS.filter(({ key }) => ai.analysis[key].length > 0).map(({ key, title }, i) => (
+            <motion.div
+              key={key}
+              className={card}
+              initial={{ opacity: 0, y: 60 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ ...fluid, delay: 0.15 * (i + 1) }}
             >
-              Go to Dashboard
-            </a>
-          </div>
-        )}
-
-        {/* Insights Section */}
-        {ai && (
-          <div ref={ref} className="grid gap-6 md:grid-cols-2">
-            {/* Summary */}
-            <div className="rounded-2xl border border-slate-200 bg-white/60 p-6 shadow-sm backdrop-blur-sm transition hover:shadow-md">
-              <h3 className="mb-3 text-lg font-semibold text-slate-800">
-                Summary
-              </h3>
-              <p className="whitespace-pre-wrap text-sm text-slate-600">
-                {ai.summary}
-              </p>
-            </div>
-
-            {/* Observations */}
-            <div className="rounded-2xl border border-slate-200 bg-white/60 p-6 shadow-sm backdrop-blur-sm transition hover:shadow-md">
-              <h3 className="mb-3 text-lg font-semibold text-slate-800">
-                Observations
-              </h3>
-              <ul className="ml-5 list-disc space-y-1 text-sm text-slate-600">
-                {(ai.observations || []).map((x: string, i: number) => (
-                  <li key={i}>{x}</li>
+              <h2 className={`${heading} mb-3`}>{title}</h2>
+              <ul className="ml-5 list-disc space-y-2 leading-relaxed text-body marker:text-action">
+                {ai.analysis[key].map((x, j) => (
+                  <motion.li key={j} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} transition={{ ...fluid, delay: 0.15 * (i + 1) + 0.08 * j }}>
+                    {x}
+                  </motion.li>
                 ))}
               </ul>
-            </div>
-
-            {/* Savings Suggestions */}
-            <div className="rounded-2xl border border-slate-200 bg-white/60 p-6 shadow-sm backdrop-blur-sm transition hover:shadow-md">
-              <h3 className="mb-3 text-lg font-semibold text-slate-800">
-                Savings Suggestions
-              </h3>
-              <ul className="ml-5 list-disc space-y-1 text-sm text-slate-600">
-                {(ai.savingsSuggestions || []).map((x: string, i: number) => (
-                  <li key={i}>{x}</li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Budget Advice */}
-            <div className="rounded-2xl border border-slate-200 bg-white/60 p-6 shadow-sm backdrop-blur-sm transition hover:shadow-md">
-              <h3 className="mb-3 text-lg font-semibold text-slate-800">
-                Budget Advice
-              </h3>
-              <ul className="ml-5 list-disc space-y-1 text-sm text-slate-600">
-                {(ai.budgetAdvice || []).map((x: string, i: number) => (
-                  <li key={i}>{x}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        )}
-      </section>
-    </main>
+            </motion.div>
+          ))}
+        </div>
+      )}
+    </Page>
   );
 }

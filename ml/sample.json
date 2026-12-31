@@ -1,0 +1,2802 @@
+[
+ {
+  "source": "shops",
+  "text": "IMPS-089737782428-Gadgets Center-HDFC",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8131
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/661486815836/POW HING/ICICI/powhing@ybl/Payment",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.2296
+ },
+ {
+  "source": "shops",
+  "text": "UPI/451152789225/Delhi Chat/amit.475@oksbi/IDFC",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9625
+ },
+ {
+  "source": "shops",
+  "text": "Shri Radhe Krishna General Store",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.7038
+ },
+ {
+  "source": "shops",
+  "text": "Dr. Nisars Eye Care Centre",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9937
+ },
+ {
+  "source": "shops",
+  "text": "UPI/049448054903/Lancer's Convent/harpreet.273@okaxis/UTIB",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.6869
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-402590986866-New York Ice Cream-AXIS",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9892
+ },
+ {
+  "source": "shops",
+  "text": "MEDI DERMA LASER CLINIC",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9999
+ },
+ {
+  "source": "shops",
+  "text": "POS 322832XXXXXX2632 K.C. GENERAL HOSPITAL JAIPUR",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9909
+ },
+ {
+  "source": "shops",
+  "text": "RED MOON CAFE",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9847
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/752812708718/CHOCOLATE CLOTHING S/PUNB/chocolateclothings@oksbi/Payment",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.5182
+ },
+ {
+  "source": "shops",
+  "text": "UPI-DELHI PUBLIC SCHOOL - NER-delhipublicschooln@ibl-SBI0501754-764700067969-UPI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9977
+ },
+ {
+  "source": "shops",
+  "text": "UPI-K.K. INTERIOR-interior@okicici-BARB0444370-704703239139-UPI",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9047
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/373303581988/AIRMID HOSPITAL/ICICI/airmidhospital@axl/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9984
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-897777052996-Paradise Mens Wear-UTIB",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8852
+ },
+ {
+  "source": "shops",
+  "text": "Agasthiar Siddha Herbal Health Clinic",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9992
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/428355720119/UR’S CAR WASH/ICICI/urscarwash@okhdfcbank/Payment",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9889
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/309886287222/NANOMED CLINICAL LAB/BARB/nanomedclinicallab@paytm/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9972
+ },
+ {
+  "source": "shops",
+  "text": "M.L. KHANNA D.A.V. PUBLIC SCHOOL",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9987
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/579923288865/MAHILA SEVA SAMAJA S/SBI/mahilasevasamajasc@oksbi/Payment",
+  "category": "Education",
+  "model": "Health",
+  "confidence": 0.7329
+ },
+ {
+  "source": "shops",
+  "text": "FS Kati Roll Junction",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9564
+ },
+ {
+  "source": "shops",
+  "text": "7SIS NORTH EAST STORE",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.6884
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Loya",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.5667
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Hwak Cleaners",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9841
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-494826167308-Pradhan Mantri Jan Aushdhi Kendra-IDFC",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.8219
+ },
+ {
+  "source": "shops",
+  "text": "Dr. Sarabjot Clinic",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9814
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/736890171202/SIDDHIVINAYAK SURGIC/PUNB/siddhivinayaksurgi@paytm/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.6603
+ },
+ {
+  "source": "shops",
+  "text": "Paid to RIMS international school",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9978
+ },
+ {
+  "source": "shops",
+  "text": "UP THE BISTRO",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9768
+ },
+ {
+  "source": "shops",
+  "text": "VIVEKANANDA YOGA ANUSANDHANA SAMSTHANA",
+  "category": "Entertainment",
+  "model": "Health",
+  "confidence": 0.5052
+ },
+ {
+  "source": "shops",
+  "text": "UPI-KNOWLEDGE HIGH SCHOOL-knowledgehighschoo@okicici-UTIB0495698-542683326444-UPI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9997
+ },
+ {
+  "source": "shops",
+  "text": "POS 383355XXXXXX6123 GUHINA PUNE",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.4285
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-538327581712-Gokul Bar & Wine shop-PUNB",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9877
+ },
+ {
+  "source": "shops",
+  "text": "POS 810417XXXXXX2940 SMACK TRAVEL BANGALORE",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.4562
+ },
+ {
+  "source": "shops",
+  "text": "UPI/826940273801/People Tree Hospitals/pooja.706@ibl/YESB",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9928
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-322000798701-Kush Oral Surgery-IDFC",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.89
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-860518281048-New Kudla-SBI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.8225
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/477481093110/GILL SERVICE STATION/BARB/gillservicestation@okicici/Payment",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.8949
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/646934012166/DEVI/SBI/devi@okicici/Payment",
+  "category": "Entertainment",
+  "model": "Travel",
+  "confidence": 0.2986
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Bhadrahomeo",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.4497
+ },
+ {
+  "source": "shops",
+  "text": "UPI-CAMBRIDGE MONTESSORI-cambridgemontessor@okaxis-AXIS0904361-135239821702-UPI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9232
+ },
+ {
+  "source": "shops",
+  "text": "Cosmo Dhaba",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9892
+ },
+ {
+  "source": "shops",
+  "text": "UPI-SCARPA-scarpa@okicici-YESB0795429-935190469183-UPI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.3962
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Breya",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.7647
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/260866757368/KIRAN MEDICAL STORE/UTIB/kiranmedicalstore@paytm/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9866
+ },
+ {
+  "source": "shops",
+  "text": "Paid to VIP - Skybags store",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8532
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Enzo Robotics",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.4194
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Janahaar",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.4981
+ },
+ {
+  "source": "shops",
+  "text": "POS 991983XXXXXX9479 MOBILE STORE LUDHIANA",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9071
+ },
+ {
+  "source": "shops",
+  "text": "UPI/746389678037/Aprotonix/rohan.993@okaxis/ICICI",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.3881
+ },
+ {
+  "source": "shops",
+  "text": "UPI/549801775859/\"Kumar Nursing Home, Bengaluru Rural\"/sneha.860@oksbi/ICICI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9825
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Sukhda Hospital",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9991
+ },
+ {
+  "source": "shops",
+  "text": "UPI-MIRAGE-mirage@okaxis-IDFC0699163-835522576051-UPI",
+  "category": "Food",
+  "model": "Travel",
+  "confidence": 0.4052
+ },
+ {
+  "source": "shops",
+  "text": "The Phone Arena",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.694
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/685940462343/BATTLEFIELD/AXIS/battlefield@oksbi/Payment",
+  "category": "Health",
+  "model": "Food",
+  "confidence": 0.5655
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/406004127940/DAVE GRAY HOSPITAL/SBI/davegrayhospital@okaxis/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9995
+ },
+ {
+  "source": "shops",
+  "text": "STEP IN CLOSET",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.762
+ },
+ {
+  "source": "shops",
+  "text": "UPI-DR. SETHI'S DENTAL STUDIO-sethisdentalstudio@axl-HDFC0443164-391648097254-UPI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9648
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/058331318897/TRIDA/UTIB/trida@ibl/Payment",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.3851
+ },
+ {
+  "source": "shops",
+  "text": "POS 762998XXXXXX7650 HARSHINI BAKERY HYDERABAD",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9157
+ },
+ {
+  "source": "shops",
+  "text": "UPI-FARHEEN CHICKEN-farheenchicken@axl-YESB0974745-690989347253-UPI",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.8088
+ },
+ {
+  "source": "shops",
+  "text": "UPI/866221686294/Yulu Bike Zone/deepak.180@ybl/SBI",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9861
+ },
+ {
+  "source": "shops",
+  "text": "TREND AUTOMOBILES",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.8739
+ },
+ {
+  "source": "shops",
+  "text": "UPI/918478676917/Abaran Jewellers/arjun.949@paytm/KOTAK",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9974
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Ganga International School",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9979
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/578835494099/ADAPT TOURS & TRAVEL/UTIB/adapttourstravels@axl/Payment",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9885
+ },
+ {
+  "source": "shops",
+  "text": "UPI/522616428631/Regal Palace Men's Salon/rohan.426@paytm/HDFC",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.8306
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-491144647266-Homoeo Pharma-HDFC",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9995
+ },
+ {
+  "source": "shops",
+  "text": "UPI/809878560123/CarzSpa - Car Detailing Studio/anita.286@ibl/UTIB",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9788
+ },
+ {
+  "source": "shops",
+  "text": "GOOD SHEPHERD HIGH SCHOOL",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9982
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/609186130533/VELAMMAL VIDHYASHRAM/KOTAK/velammalvidhyashra@okhdfcbank/Payment",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.7482
+ },
+ {
+  "source": "shops",
+  "text": "UPI/005102852203/HMV International School/lakshmi.825@ybl/YESB",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9982
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/600329600432/SONI STORE/KOTAK/sonistore@paytm/Payment",
+  "category": "Groceries",
+  "model": "Shopping",
+  "confidence": 0.6222
+ },
+ {
+  "source": "shops",
+  "text": "UPI/452920891405/Wood Castle Hotel/divya.052@ibl/PUNB",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.6813
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-990798101357-Datta Men's Fashion-ICICI",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8821
+ },
+ {
+  "source": "shops",
+  "text": "PLATFORM 65",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.5595
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/730705002238/OM SHAKTI STORE/UTIB/omshaktistore@ybl/Payment",
+  "category": "Groceries",
+  "model": "Shopping",
+  "confidence": 0.5685
+ },
+ {
+  "source": "shops",
+  "text": "UPI-KENGERI COMMUNITY HEALTH -kengericommunityhe@ibl-YESB0330145-235409841821-UPI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9643
+ },
+ {
+  "source": "shops",
+  "text": "UPI-NETRASPANDANA HEALTHCARE -netraspandanahealt@ybl-BARB0369178-674826515742-UPI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.998
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/129538661703/SUPER FABRICS/KOTAK/superfabrics@ybl/Payment",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.7715
+ },
+ {
+  "source": "shops",
+  "text": "SHREE VINAYAKA JUICE CENTER",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.8784
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Rahman Public School",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9988
+ },
+ {
+  "source": "shops",
+  "text": "HSR JUICY CAFE",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9995
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/688005663227/SHANKAR KARYANA STOR/UTIB/shankarkaryanastor@okaxis/Payment",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.4538
+ },
+ {
+  "source": "shops",
+  "text": "Punjab hair dressers",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9176
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Hilton Gym Obesity clinic",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9992
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/066745460712/MUNICIPAL CORPORATIO/BARB/municipalcorporati@axl/Payment",
+  "category": "Education",
+  "model": "Bills",
+  "confidence": 0.8084
+ },
+ {
+  "source": "shops",
+  "text": "Apple Office Solutions",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8421
+ },
+ {
+  "source": "shops",
+  "text": "UPI/976238183788/Dr. Yogeshwari Gupta/divya.065@okicici/SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.2922
+ },
+ {
+  "source": "shops",
+  "text": "Paid to C.S.I. Middle School",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9991
+ },
+ {
+  "source": "shops",
+  "text": "SRI VIJAYA LAXMI FOOD COURT",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.7966
+ },
+ {
+  "source": "shops",
+  "text": "UPI/607929836893/Poornaprajna School/harpreet.450@oksbi/ICICI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9896
+ },
+ {
+  "source": "shops",
+  "text": "Aura Cafe",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9983
+ },
+ {
+  "source": "shops",
+  "text": "STREET STOPPERS",
+  "category": "Food",
+  "model": "Shopping",
+  "confidence": 0.57
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-959284097950-Sri Venkataswara Arogya Nilayam-SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.7277
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Walimbe Eye Clinic",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.999
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-361591066682-Fatangs united-SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.2522
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/174321486121/FRENCH CONNECTION/SBI/frenchconnection@ibl/Payment",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.804
+ },
+ {
+  "source": "shops",
+  "text": "UPI-SHYAM UROLOGICAL HOSPITAL-shyamurologicalhos@okhdfcbank-AXIS0967854-102144182300-UPI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9992
+ },
+ {
+  "source": "shops",
+  "text": "POS 836591XXXXXX4558 COMPUTER AIDED DESIGN LABORATORY BANGALORE",
+  "category": "Education",
+  "model": "Shopping",
+  "confidence": 0.6726
+ },
+ {
+  "source": "shops",
+  "text": "POS 932335XXXXXX6439 HOTEL BLUE STAR MUMBAI",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.8052
+ },
+ {
+  "source": "shops",
+  "text": "JIMS",
+  "category": "Education",
+  "model": "Food",
+  "confidence": 0.6465
+ },
+ {
+  "source": "shops",
+  "text": "UPI-G.M MEN'S BEAUTY SALON-mensbeautysalon@paytm-UTIB0526269-335988494134-UPI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9992
+ },
+ {
+  "source": "shops",
+  "text": "UPI-JANTA DAIRY AND FIRDOUS K-jantadairyfirdousk@okicici-AXIS0369248-330868797450-UPI",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.804
+ },
+ {
+  "source": "shops",
+  "text": "FISH AND CHICKEN STORE",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.999
+ },
+ {
+  "source": "shops",
+  "text": "SAI ANURAG HOSPTIAL",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9014
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/616424720829/JADE CUCINE KITCHENS/UTIB/jadecucinekitchens@okhdfcbank/Payment",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.9614
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/383995906754/CITY CAR WASHING/BARB/citycarwashing@okhdfcbank/Payment",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9711
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-858608978417-Shivangi Fruits and Vegetables-HDFC",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9949
+ },
+ {
+  "source": "shops",
+  "text": "STAR NIGHT THE BAR",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9017
+ },
+ {
+  "source": "shops",
+  "text": "UPI/702326247674/Dr Tamhane/lakshmi.989@okaxis/BARB",
+  "category": "Health",
+  "model": "Food",
+  "confidence": 0.4789
+ },
+ {
+  "source": "shops",
+  "text": "POS 778178XXXXXX6703 CLUB HOUSE / GYM - SJR PARK VISTA LUDHIANA",
+  "category": "Health",
+  "model": "Entertainment",
+  "confidence": 0.5896
+ },
+ {
+  "source": "shops",
+  "text": "Paid to GHPS Lalbhag Siddapur",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.8713
+ },
+ {
+  "source": "shops",
+  "text": "DENTAL CENTRE",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9972
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-015101690123-Varad Medical-YESB",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9979
+ },
+ {
+  "source": "shops",
+  "text": "UPI/608991812351/Goel Dental Clinic/divya.623@ybl/SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9999
+ },
+ {
+  "source": "shops",
+  "text": "POS 902664XXXXXX5482 SIMCO GOLD COVERING PUNE",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.7731
+ },
+ {
+  "source": "shops",
+  "text": "GOVIND DHABA",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9566
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/780381011889/NATIONAL DENTAL CARE/KOTAK/nationaldentalcare@okicici/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9943
+ },
+ {
+  "source": "shops",
+  "text": "kakatiya high school",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9986
+ },
+ {
+  "source": "shops",
+  "text": "UPI-TEA AND SNACKS-teasnacks@ibl-HDFC0570407-672502595021-UPI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9998
+ },
+ {
+  "source": "shops",
+  "text": "Natural Juice Point",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9117
+ },
+ {
+  "source": "shops",
+  "text": "POS 241712XXXXXX2598 CENTRAL RESEARCH LABORATORY MUMBAI",
+  "category": "Education",
+  "model": "Health",
+  "confidence": 0.4877
+ },
+ {
+  "source": "shops",
+  "text": "BISHI PAPER",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9138
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-785893181547-Hunger House-YESB",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.7776
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/496633593029/RIYAN'S TEA JOINT/SBI/riyansteajoint@okicici/Payment",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9729
+ },
+ {
+  "source": "shops",
+  "text": "UPI/119949738026/Crowne Plaza/amit.966@ybl/PUNB",
+  "category": "Travel",
+  "model": "Food",
+  "confidence": 0.4689
+ },
+ {
+  "source": "shops",
+  "text": "POS 109593XXXXXX3878 AKJ RENT A CAB PRIVATE LIMITED PUNE",
+  "category": "Transport",
+  "model": "Rent",
+  "confidence": 0.5089
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-974077174723-Chaayos @ Shack-ICICI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.954
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Sri Sai Sagar",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.8373
+ },
+ {
+  "source": "shops",
+  "text": "JESSICA GENERAL STORE",
+  "category": "Shopping",
+  "model": "Groceries",
+  "confidence": 0.6095
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Brew Toast",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9969
+ },
+ {
+  "source": "shops",
+  "text": "UPI-NEW LUCKY RESTAURANT-newluckyrestaurant@ybl-UTIB0589395-152098710242-UPI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9937
+ },
+ {
+  "source": "shops",
+  "text": "UPI/561039513125/Sai florist/divya.442@okaxis/SBI",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9174
+ },
+ {
+  "source": "shops",
+  "text": "POS 479358XXXXXX0628 BHOGILAL MULCHAND DELHI",
+  "category": "Food",
+  "model": "Shopping",
+  "confidence": 0.3853
+ },
+ {
+  "source": "shops",
+  "text": "NAMAN CREATION",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.7666
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-750187753261-Gulmohar Garden Cafe-ICICI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9891
+ },
+ {
+  "source": "shops",
+  "text": "Shrinivas Automobile",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.7882
+ },
+ {
+  "source": "shops",
+  "text": "UPI-SUGAM HOSPITALS-sugamhospitals@ybl-IDFC0839404-158541789142-UPI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9996
+ },
+ {
+  "source": "shops",
+  "text": "Sri Varma and Spine Care Centre",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9764
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Dine Estee",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.7657
+ },
+ {
+  "source": "shops",
+  "text": "UPI/670659529479/Yummy Pair/priya.047@ibl/HDFC",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.4304
+ },
+ {
+  "source": "shops",
+  "text": "Style Shoes",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9953
+ },
+ {
+  "source": "shops",
+  "text": "PUNJAB SHOES",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.93
+ },
+ {
+  "source": "shops",
+  "text": "BHARATEEYAM THE INDIAN CUSINE",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.8164
+ },
+ {
+  "source": "shops",
+  "text": "SAREENIKETRHAN SHOPPING MALL",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9634
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-991851488300-hi styyle-ICICI",
+  "category": "Other",
+  "model": "Shopping",
+  "confidence": 0.5451
+ },
+ {
+  "source": "shops",
+  "text": "Paid to \"Primary Health Centre , Jaipur\"",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9893
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Aishwarya Opticals",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9662
+ },
+ {
+  "source": "shops",
+  "text": "POS 669092XXXXXX0162 AALAM BIRYANI CORNER BANGALORE",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.938
+ },
+ {
+  "source": "shops",
+  "text": "UPI/378670807070/Z.P Marathi School/karan.018@paytm/ICICI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9991
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Lowry Memorial College",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9864
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-450354840932-Two Wheeler Repair-HDFC",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9602
+ },
+ {
+  "source": "shops",
+  "text": "E-SQUARE XION",
+  "category": "Entertainment",
+  "model": "Shopping",
+  "confidence": 0.7575
+ },
+ {
+  "source": "shops",
+  "text": "UPI/194676227443/Hotel Dream Land Family Restaurant/neha.302@ybl/IDFC",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9477
+ },
+ {
+  "source": "shops",
+  "text": "POS 891142XXXXXX0456 SHREE RADHEY KRISHNA TELECOM DELHI",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.7906
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/355508439906/DHANWANTHRALAYA AYUR/KOTAK/dhanwanthralayaayu@okaxis/Payment",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9641
+ },
+ {
+  "source": "shops",
+  "text": "Shubham Dental Clinic",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 1.0
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-890540538021-Harvest International School-BARB",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9949
+ },
+ {
+  "source": "shops",
+  "text": "UPI/411676832549/Denton Dental Clinic/gurpreet.406@oksbi/KOTAK",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 1.0
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Kendriya Vidyalaya CRPF",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9894
+ },
+ {
+  "source": "shops",
+  "text": "Paid to AR electricals",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9903
+ },
+ {
+  "source": "shops",
+  "text": "AKSHAY HARDWARE AND ELECTRICALS",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9972
+ },
+ {
+  "source": "shops",
+  "text": "DR. KAVITHA IYER'S ORTHODONTICS & DENTAL CENTRE",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9935
+ },
+ {
+  "source": "shops",
+  "text": "UPI/612029854929/Stheart/ravi.441@paytm/PUNB",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.3925
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-498876728627-Bangalore Iyenger Bakery-UTIB",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.993
+ },
+ {
+  "source": "shops",
+  "text": "viking",
+  "category": "Food",
+  "model": "Transport",
+  "confidence": 0.2388
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/947147032899/BHUJI/UTIB/bhuji@paytm/Payment",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.9315
+ },
+ {
+  "source": "shops",
+  "text": "J.S. Fruits and Vegetables",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9983
+ },
+ {
+  "source": "shops",
+  "text": "POS 720607XXXXXX9669 SHREE GANESH SWEETS & SAVORIES MUMBAI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.855
+ },
+ {
+  "source": "shops",
+  "text": "POS 642878XXXXXX3001 TRIGAZ JAIPUR",
+  "category": "Transport",
+  "model": "Shopping",
+  "confidence": 0.2825
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Chic Baby",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.5966
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Bangalore Nethralaya",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.8228
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/218471852388/GONZO/UTIB/gonzo@okaxis/Payment",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.8675
+ },
+ {
+  "source": "shops",
+  "text": "Paid to St Martin's School",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9986
+ },
+ {
+  "source": "shops",
+  "text": "Shagun Nisarg",
+  "category": "Entertainment",
+  "model": "Shopping",
+  "confidence": 0.4939
+ },
+ {
+  "source": "shops",
+  "text": "GYAN MANCHA",
+  "category": "Entertainment",
+  "model": "Food",
+  "confidence": 0.2385
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-467638317993-Shreeji Orthopaedic And Ent Hospital-ICICI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 1.0
+ },
+ {
+  "source": "shops",
+  "text": "GREEN LINE",
+  "category": "Travel",
+  "model": "Food",
+  "confidence": 0.3059
+ },
+ {
+  "source": "shops",
+  "text": "Navmart Navy CSD Canteen",
+  "category": "Groceries",
+  "model": "Food",
+  "confidence": 0.35
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Specs Makers",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.6032
+ },
+ {
+  "source": "shops",
+  "text": "UPI-CHANDANA BROTHERS-chandanabrothers@okhdfcbank-IDFC0054213-649550945513-UPI",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.5071
+ },
+ {
+  "source": "shops",
+  "text": "UPI/DR/148410035235/ROJA STORES/YESB/rojastores@ibl/Payment",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9005
+ },
+ {
+  "source": "shops",
+  "text": "Money Health Center",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9381
+ },
+ {
+  "source": "shops",
+  "text": "POS 255656XXXXXX1282 KWALITY DRY CLEANING CHENNAI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9259
+ },
+ {
+  "source": "shops",
+  "text": "BogoBazaar.com",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.6572
+ },
+ {
+  "source": "shops",
+  "text": "Paid to SubCentre Kamalanagar - I (Urban)",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9845
+ },
+ {
+  "source": "shops",
+  "text": "UPI/491070600642/China bazaar/priya.480@okhdfcbank/UTIB",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.5771
+ },
+ {
+  "source": "shops",
+  "text": "Hotel Bella Vista",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9003
+ },
+ {
+  "source": "shops",
+  "text": "UPI/351875814819/Bitco Bangles/geeta.485@ibl/YESB",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.3835
+ },
+ {
+  "source": "shops",
+  "text": "UPI-ABY BABY-abybaby@okicici-AXIS0011898-660042207111-UPI",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.648
+ },
+ {
+  "source": "shops",
+  "text": "UPI/408804097815/JMD Computer/harpreet.363@axl/IDFC",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9622
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-803939505309-\"Kumud Heart Hospital and Medical Nursing Home, Ahmedabad\"-SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 1.0
+ },
+ {
+  "source": "shops",
+  "text": "UPI/525705580799/Kalinga's Kitchen/sunita.730@oksbi/ICICI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.7986
+ },
+ {
+  "source": "shops",
+  "text": "SEASEE",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.6161
+ },
+ {
+  "source": "shops",
+  "text": "Paid to Force Gym",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9361
+ },
+ {
+  "source": "shops",
+  "text": "IMPS-460732169448-Khara Fracture and Orthopaedic Hospital-SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9999
+ },
+ {
+  "source": "shops",
+  "text": "Papaya",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.4754
+ },
+ {
+  "source": "shops",
+  "text": "POS 317005XXXXXX8085 SUNDAR GANGA NIVAS CHENNAI",
+  "category": "Travel",
+  "model": "Food",
+  "confidence": 0.3431
+ },
+ {
+  "source": "shops",
+  "text": "UPI/553821702377/Musheerabad Wallyball Playground -Adikmet (Basthi Dawakhana)/rohan.138@okhdfcbank/BARB",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.7009
+ },
+ {
+  "source": "public",
+  "text": "loan repayment this month via Axis Bank Loan",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9011
+ },
+ {
+  "source": "public",
+  "text": "UPI/Housing.com Rent/amit.245@okhdfcbank/Payment/KOTAK",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9783
+ },
+ {
+  "source": "public",
+  "text": "IMPS-0438214422-AMIT RAO-IDFC-BigBasket",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.7105
+ },
+ {
+  "source": "public",
+  "text": "insurance premium paid to HDFC Life Insurance",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9815
+ },
+ {
+  "source": "public",
+  "text": "GST on Bank Charges Ref#72853761",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9701
+ },
+ {
+  "source": "public",
+  "text": "EMI GoibiboGURGAON",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.3256
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH ICICI Prudential 4034250258",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9204
+ },
+ {
+  "source": "public",
+  "text": "POS Practo Pharmacy DELHI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9982
+ },
+ {
+  "source": "public",
+  "text": "UPI/Bangalore Water Board/suresh.382@okicici/Payment/HDFC",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.3987
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH NoBroker Rent Payment 2653954607",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9998
+ },
+ {
+  "source": "public",
+  "text": "insurance premium paid to Max Bupa Health",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9442
+ },
+ {
+  "source": "public",
+  "text": "UPI/Amazon Prime Video/pooja.620@okicici/Payment/AXIS",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9465
+ },
+ {
+  "source": "public",
+  "text": "UPI-PPF Deposit-vikas.586@paytm-AXIS-009850939-UPI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.312
+ },
+ {
+  "source": "public",
+  "text": "dinner at Behrouz Biryani with friends",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9918
+ },
+ {
+  "source": "public",
+  "text": "salon appointment at Jawed Habib",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9953
+ },
+ {
+  "source": "public",
+  "text": "school van fee for Cuemath",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9998
+ },
+ {
+  "source": "public",
+  "text": "semester fee via Coursera",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9911
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-AXIS0000275-ANITA RAO-IRCTC",
+  "category": "Transport",
+  "model": "Other",
+  "confidence": 0.7959
+ },
+ {
+  "source": "public",
+  "text": "Ola Cabs GURGAON IN",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9184
+ },
+ {
+  "source": "public",
+  "text": "SBI ATM Withdrawal Ref#70944596",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9695
+ },
+ {
+  "source": "public",
+  "text": "POS Max Healthcare BANGALORE",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9673
+ },
+ {
+  "source": "public",
+  "text": "HDFC Home Loan EMI PAYMENT",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9615
+ },
+ {
+  "source": "public",
+  "text": "UPI/Akasa Air/pooja.716@okicici/Payment/IDFC",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9763
+ },
+ {
+  "source": "public",
+  "text": "Bachpan Play School Ref#49418478",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9945
+ },
+ {
+  "source": "public",
+  "text": "IMPS-8560763609-SURESH PILLAI-AXIS-ATM Cash Withdrawal",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9984
+ },
+ {
+  "source": "public",
+  "text": "paid electricity bill to BSES Rajdhani",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9976
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-IDFC0000195-SURESH KAPOOR-Overdraft Interest Charge",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9686
+ },
+ {
+  "source": "public",
+  "text": "exam fee paid to BYJU'S",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9865
+ },
+ {
+  "source": "public",
+  "text": "penalty charge: GST on Bank Charges",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.8699
+ },
+ {
+  "source": "public",
+  "text": "IMPS-9841936905-MEERA DESAI-KOTAK-School Fee Payment",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.8956
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH College Tuition NEFT 7937066013",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9996
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-YES BANK0000110-SANJAY NAIR-Flipkart",
+  "category": "Shopping",
+  "model": "Other",
+  "confidence": 0.6226
+ },
+ {
+  "source": "public",
+  "text": "purchased prescription at MedPlus",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.6466
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-IDFC0000251-ANITA SHARMA-NoBroker Rent Payment",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9345
+ },
+ {
+  "source": "public",
+  "text": "lunch bill paid at Faasos",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9851
+ },
+ {
+  "source": "public",
+  "text": "home loan EMI payment to Property Owner NEFT",
+  "category": "Rent",
+  "model": "Other",
+  "confidence": 0.5439
+ },
+ {
+  "source": "public",
+  "text": "bought vegetables and essentials at Swiggy Instamart",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9793
+ },
+ {
+  "source": "public",
+  "text": "UPI/P2A/883641880163/MANOJ MALHOTRA/UPI/AXIS Bank",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9459
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-HDFC0000456-DIVYA GUPTA-HDFC ATM Withdrawal",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9954
+ },
+ {
+  "source": "public",
+  "text": "IMPS-0028575123-PRIYA NAIR-SBI-PVR Cinemas",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9861
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-SBI0000839-MANOJ GUPTA-SMS Alert Charges",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9914
+ },
+ {
+  "source": "public",
+  "text": "UPI/Bachpan Play School/ritu.741@ybl/Payment/HDFC",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9945
+ },
+ {
+  "source": "public",
+  "text": "AUTO DEBIT EMI L&T Finance Loan",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9988
+ },
+ {
+  "source": "public",
+  "text": "hospital bill paid to Columbia Asia",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9524
+ },
+ {
+  "source": "public",
+  "text": "lab test fee at Narayana Health",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9714
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-ICICI0000908-KARAN VERMA-YouTube Premium",
+  "category": "Entertainment",
+  "model": "Other",
+  "confidence": 0.5321
+ },
+ {
+  "source": "public",
+  "text": "exam fee paid to School Fee Payment",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9993
+ },
+ {
+  "source": "public",
+  "text": "Fortis Healthcare Ref#41157107",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9991
+ },
+ {
+  "source": "public",
+  "text": "MOB/SELFFT/3460518342/4220760359",
+  "category": "Other",
+  "model": "Shopping",
+  "confidence": 0.3186
+ },
+ {
+  "source": "public",
+  "text": "IMPS-3190800785-VIKAS KAPOOR-YES BANK-Housing.com Rent",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.456
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-YES BANK0000728-MEERA SHARMA-NoBroker Rent Payment",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9163
+ },
+ {
+  "source": "public",
+  "text": "salon appointment at Urban Company",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9841
+ },
+ {
+  "source": "public",
+  "text": "1mg Pharmacy MUMBAI IN",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9978
+ },
+ {
+  "source": "public",
+  "text": "UPI/Rapido/vikas.157@okaxis/Payment/AXIS",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9056
+ },
+ {
+  "source": "public",
+  "text": "flight booking on OYO Rooms",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9985
+ },
+ {
+  "source": "public",
+  "text": "internet bill paid to BSES Rajdhani",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.997
+ },
+ {
+  "source": "public",
+  "text": "Sony LIV Ref#77541168",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.8637
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-YES BANK0000825-AMIT REDDY-PVR Cinemas",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9815
+ },
+ {
+  "source": "public",
+  "text": "coffee at Third Wave Coffee",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9987
+ },
+ {
+  "source": "public",
+  "text": "utility bill for ACT Fibernet",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9652
+ },
+ {
+  "source": "public",
+  "text": "NEFT/YES BANKH72513617993/VIKAS SHARMA/HDFC BANK/00016992591729",
+  "category": "Other",
+  "model": "Health",
+  "confidence": 0.4558
+ },
+ {
+  "source": "public",
+  "text": "UPI-BookMyShow-anita.568@paytm-ICICI-195052146-UPI",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9079
+ },
+ {
+  "source": "public",
+  "text": "IMPS-4779649389-SURESH VERMA-KOTAK-Cult.fit",
+  "category": "Other",
+  "model": "Health",
+  "confidence": 0.9271
+ },
+ {
+  "source": "public",
+  "text": "POS FASTag Recharge PUNE",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.6388
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-AXIS0000143-DIVYA DESAI-BYJU'S",
+  "category": "Education",
+  "model": "Other",
+  "confidence": 0.7441
+ },
+ {
+  "source": "public",
+  "text": "EMI GoibiboCHENNAI",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.4639
+ },
+ {
+  "source": "public",
+  "text": "UPI-School Fee Payment-priya.822@paytm-HDFC-559439455-UPI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9998
+ },
+ {
+  "source": "public",
+  "text": "Late Payment Fee PUNE IN",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.7329
+ },
+ {
+  "source": "public",
+  "text": "loan repayment this month via Tata Capital Loan",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.7844
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Little Millennium 7562240364",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.7164
+ },
+ {
+  "source": "public",
+  "text": "HP Petrol Pump GURGAON IN",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9938
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Zerodha 5773012838",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9202
+ },
+ {
+  "source": "public",
+  "text": "Columbia Asia",
+  "category": "Health",
+  "model": "Shopping",
+  "confidence": 0.3302
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Tata Power 3981332608",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9223
+ },
+ {
+  "source": "public",
+  "text": "UPI-Zerodha-karan.523@okaxis-ICICI-521295413-UPI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9202
+ },
+ {
+  "source": "public",
+  "text": "Zomato",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9549
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-KOTAK0000552-ARJUN IYER-Practo Consultation",
+  "category": "Health",
+  "model": "Other",
+  "confidence": 0.5797
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-SBI0000319-MEERA IYER-Reliance Fresh",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.6067
+ },
+ {
+  "source": "public",
+  "text": "school van fee for Kidzee",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9998
+ },
+ {
+  "source": "public",
+  "text": "invested in Zerodha",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.8949
+ },
+ {
+  "source": "public",
+  "text": "IMPS-2531655329-PRIYA SHARMA-HDFC-NoBroker Rent Payment",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9714
+ },
+ {
+  "source": "public",
+  "text": "hotel booked through MakeMyTrip",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9711
+ },
+ {
+  "source": "public",
+  "text": "POS Lakme Salon PUNE",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9871
+ },
+ {
+  "source": "public",
+  "text": "moved funds between my own accounts",
+  "category": "Other",
+  "model": "Shopping",
+  "confidence": 0.2247
+ },
+ {
+  "source": "public",
+  "text": "Fortis Healthcare CHENNAI IN",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.997
+ },
+ {
+  "source": "public",
+  "text": "medical checkup payment to Practo Consultation",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9963
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Tata Power 1987998370",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9223
+ },
+ {
+  "source": "public",
+  "text": "kids class fee paid to Kumon Learning",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9986
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-AXIS0000206-VIKAS KAPOOR-Property Owner NEFT",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.3991
+ },
+ {
+  "source": "public",
+  "text": "Cult.fit PUNE IN",
+  "category": "Other",
+  "model": "Health",
+  "confidence": 0.9211
+ },
+ {
+  "source": "public",
+  "text": "SELF FUND TRANSFER FROM VIKRAM SHARMA (494968299033324)",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9844
+ },
+ {
+  "source": "public",
+  "text": "Overdraft Interest Charge GURGAON IN",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9017
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-YES BANK0000777-ROHAN MENON-Practo Pharmacy",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9387
+ },
+ {
+  "source": "public",
+  "text": "UPI/Urban Company/meera.705@okicici/Payment/KOTAK",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.6327
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-IDFC0000856-SANJAY SHARMA-Apple Music",
+  "category": "Entertainment",
+  "model": "Other",
+  "confidence": 0.5259
+ },
+ {
+  "source": "public",
+  "text": "Sportskids Academy",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.6743
+ },
+ {
+  "source": "public",
+  "text": "EMI JioHotstar",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.7527
+ },
+ {
+  "source": "public",
+  "text": "ICICI Home Loan EMI PAYMENT",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9615
+ },
+ {
+  "source": "public",
+  "text": "POS Kumon Learning CHENNAI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9851
+ },
+ {
+  "source": "public",
+  "text": "coffee at Subway",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9954
+ },
+ {
+  "source": "public",
+  "text": "UPI-INOX Movies-pooja.193@oksbi-HDFC-889433302-UPI",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9902
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH LIC Premium 5057296193",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9027
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Tata Power 0814679471",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9223
+ },
+ {
+  "source": "public",
+  "text": "IMPS-8562293921-SNEHA DESAI-IDFC-NPS Contribution",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9931
+ },
+ {
+  "source": "public",
+  "text": "Kumon Learning MUMBAI IN",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9832
+ },
+ {
+  "source": "public",
+  "text": "tuition fee paid to Vedantu",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9931
+ },
+ {
+  "source": "public",
+  "text": "UPI-Bharat Petroleum-amit.506@okaxis-IDFC-744034462-UPI",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9814
+ },
+ {
+  "source": "public",
+  "text": "POS Zerodha MUMBAI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.4939
+ },
+ {
+  "source": "public",
+  "text": "UPI-Vedantu-suresh.946@ybl-SBI-506113222-UPI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9227
+ },
+ {
+  "source": "public",
+  "text": "Uber",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9576
+ },
+ {
+  "source": "public",
+  "text": "petrol bill at Namma Metro",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9977
+ },
+ {
+  "source": "public",
+  "text": "POS Max Healthcare CHENNAI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9852
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-HDFC0000342-ANJALI PILLAI-Subway",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.3713
+ },
+ {
+  "source": "public",
+  "text": "purchased prescription at Netmeds",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.5544
+ },
+ {
+  "source": "public",
+  "text": "UPI/Chai Point/meera.251@ybl/Payment/SBI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9822
+ },
+ {
+  "source": "public",
+  "text": "paid electricity bill to Vodafone Idea",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9956
+ },
+ {
+  "source": "public",
+  "text": "POS Bachpan Play School DELHI",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9905
+ },
+ {
+  "source": "public",
+  "text": "travel booking payment to Vistara",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9991
+ },
+ {
+  "source": "public",
+  "text": "movie tickets booked on Sony LIV",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9917
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-KOTAK0000479-AMIT KAPOOR-Reliance Trends",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8223
+ },
+ {
+  "source": "public",
+  "text": "SBI ATM Withdrawal Ref#53014919",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9695
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH ATM Cash Withdrawal 5403053323",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9914
+ },
+ {
+  "source": "public",
+  "text": "movie tickets booked on YouTube Premium",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9936
+ },
+ {
+  "source": "public",
+  "text": "annual premium for HDFC Life Insurance",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9827
+ },
+ {
+  "source": "public",
+  "text": "Jio Fiber Ref#59828487",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9624
+ },
+ {
+  "source": "public",
+  "text": "Little Millennium Ref#21024804",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.7164
+ },
+ {
+  "source": "public",
+  "text": "UPI/H&M/pooja.280@oksbi/Payment/KOTAK",
+  "category": "Shopping",
+  "model": "Food",
+  "confidence": 0.4175
+ },
+ {
+  "source": "public",
+  "text": "weekly grocery shopping at More Supermarket",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9996
+ },
+ {
+  "source": "public",
+  "text": "paid Namma Metro for a ride",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9974
+ },
+ {
+  "source": "public",
+  "text": "Cuemath Ref#89263959",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9296
+ },
+ {
+  "source": "public",
+  "text": "NEFT/YES BANKH61817111112/SANJAY NAIR/AXIS BANK/00017204293069",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9015
+ },
+ {
+  "source": "public",
+  "text": "POS BSES Rajdhani CHENNAI",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.7505
+ },
+ {
+  "source": "public",
+  "text": "SELF FUND TRANSFER FROM RITU BOSE (933165247759986)",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9907
+ },
+ {
+  "source": "public",
+  "text": "monthly Vodafone Idea bill payment",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9586
+ },
+ {
+  "source": "public",
+  "text": "UPI/Netmeds/vikas.477@paytm/Payment/SBI",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9734
+ },
+ {
+  "source": "public",
+  "text": "paid Ola Cabs for a ride",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9984
+ },
+ {
+  "source": "public",
+  "text": "Zepto Ref#07000352",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9094
+ },
+ {
+  "source": "public",
+  "text": "Overdraft Interest Charge deducted from account",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.8472
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-YES BANK0000635-KARAN BOSE-Subway",
+  "category": "Food",
+  "model": "Other",
+  "confidence": 0.6989
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Bachpan Play School 6516371548",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9945
+ },
+ {
+  "source": "public",
+  "text": "IMPS/P2A/513518801882/MANOJSHARMA/AXISBANK/IMPStran/7285610351",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.4522
+ },
+ {
+  "source": "public",
+  "text": "EMI Ajio",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.5371
+ },
+ {
+  "source": "public",
+  "text": "medical checkup payment to Fortis Healthcare",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 1.0
+ },
+ {
+  "source": "public",
+  "text": "EMI Jawed HabibCHENNAI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9138
+ },
+ {
+  "source": "public",
+  "text": "UPI-Faasos-sneha.151@ybl-KOTAK-989981424-UPI",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9709
+ },
+ {
+  "source": "public",
+  "text": "IMPS-7108629142-ARJUN JOSHI-ICICI-BESCOM",
+  "category": "Bills",
+  "model": "Other",
+  "confidence": 0.784
+ },
+ {
+  "source": "public",
+  "text": "monthly rent paid via Property Owner NEFT",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9981
+ },
+ {
+  "source": "public",
+  "text": "Spotify Premium subscription auto debit",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.994
+ },
+ {
+  "source": "public",
+  "text": "UPI/Jio Fiber/sneha.579@okaxis/Payment/ICICI",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.9624
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Airbnb 5385603975",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9547
+ },
+ {
+  "source": "public",
+  "text": "HDFC Mutual Fund SIP Ref#81404453",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.951
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-AXIS0000771-SURESH IYER-INOX Movies",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.6204
+ },
+ {
+  "source": "public",
+  "text": "online purchase from Myntra",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9203
+ },
+ {
+  "source": "public",
+  "text": "MOB/SELFFT/3676501801/4127260415",
+  "category": "Other",
+  "model": "Shopping",
+  "confidence": 0.3186
+ },
+ {
+  "source": "public",
+  "text": "paid Lifestyle Stores for new outfit",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9193
+ },
+ {
+  "source": "public",
+  "text": "course payment on College Tuition NEFT",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9999
+ },
+ {
+  "source": "public",
+  "text": "invested in HDFC Mutual Fund SIP",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9423
+ },
+ {
+  "source": "public",
+  "text": "IMPS-4227133320-MANOJ KAPOOR-ICICI-Blinkit",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.3076
+ },
+ {
+  "source": "public",
+  "text": "lunch bill paid at Cafe Coffee Day",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.9998
+ },
+ {
+  "source": "public",
+  "text": "UPI-Netflix-karan.997@paytm-IDFC-651166970-UPI",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9285
+ },
+ {
+  "source": "public",
+  "text": "IMPS-1914751961-PRIYA CHOPRA-AXIS-Swiggy",
+  "category": "Food",
+  "model": "Other",
+  "confidence": 0.5929
+ },
+ {
+  "source": "public",
+  "text": "UPI/P2A/861057122924/SNEHA CHOPRA/UPI/HDFC Bank",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9584
+ },
+ {
+  "source": "public",
+  "text": "IMPS-0393719127-SANJAY PILLAI-YES BANK-PVR Cinemas",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9569
+ },
+ {
+  "source": "public",
+  "text": "BESCOM HYDERABAD IN",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.5011
+ },
+ {
+  "source": "public",
+  "text": "LOAN EMI DEBIT 61816638",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9993
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-YES BANK0000893-ANITA BOSE-Udemy",
+  "category": "Education",
+  "model": "Other",
+  "confidence": 0.8639
+ },
+ {
+  "source": "public",
+  "text": "cash withdrawn from HDFC ATM Withdrawal",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9762
+ },
+ {
+  "source": "public",
+  "text": "SELF FUND TRANSFER FROM ANITA SHARMA (887844840608577)",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9922
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-ICICI0000736-VIKRAM NAIR-Nykaa Fashion",
+  "category": "Shopping",
+  "model": "Other",
+  "confidence": 0.6944
+ },
+ {
+  "source": "public",
+  "text": "Zara PUNE IN",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.4635
+ },
+ {
+  "source": "public",
+  "text": "paid Reliance Trends for new outfit",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8945
+ },
+ {
+  "source": "public",
+  "text": "IMPS-6072433775-AMIT BOSE-ICICI-Housing.com Rent",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.586
+ },
+ {
+  "source": "public",
+  "text": "UPI/Bangalore Water Board/vikram.743@paytm/Payment/ICICI",
+  "category": "Bills",
+  "model": "Bills",
+  "confidence": 0.3987
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-AXIS0000961-SANJAY MALHOTRA-Reliance Fresh",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.748
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-IDFC0000132-KARAN MENON-Spencer's",
+  "category": "Groceries",
+  "model": "Other",
+  "confidence": 0.7303
+ },
+ {
+  "source": "public",
+  "text": "Housing.com Rent Ref#26218375",
+  "category": "Rent",
+  "model": "Rent",
+  "confidence": 0.9783
+ },
+ {
+  "source": "public",
+  "text": "shopping order placed on Reliance Trends",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.8772
+ },
+ {
+  "source": "public",
+  "text": "annual premium for LIC Premium",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.8094
+ },
+ {
+  "source": "public",
+  "text": "UPI/ATM Cash Withdrawal/ritu.421@oksbi/Payment/HDFC",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9914
+ },
+ {
+  "source": "public",
+  "text": "UPI-SMS Alert Charges-vikram.868@okicici-IDFC-402671132-UPI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9419
+ },
+ {
+  "source": "public",
+  "text": "Little Millennium Ref#73037894",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.7164
+ },
+ {
+  "source": "public",
+  "text": "NEFT Dr-HDFC0000894-SANJAY MENON-Apollo Pharmacy",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9303
+ },
+ {
+  "source": "public",
+  "text": "Unacademy HYDERABAD IN",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.7911
+ },
+ {
+  "source": "public",
+  "text": "Cleartrip",
+  "category": "Travel",
+  "model": "Travel",
+  "confidence": 0.9328
+ },
+ {
+  "source": "public",
+  "text": "bought vegetables and essentials at Spencer's",
+  "category": "Groceries",
+  "model": "Groceries",
+  "confidence": 0.9413
+ },
+ {
+  "source": "public",
+  "text": "INOX Movies Ref#56317999",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.9902
+ },
+ {
+  "source": "public",
+  "text": "UPI-NPS Contribution-meera.521@ybl-ICICI-075256491-UPI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.8781
+ },
+ {
+  "source": "public",
+  "text": "ECS EMI 837573",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9878
+ },
+ {
+  "source": "public",
+  "text": "UPI-Zerodha-rahul.819@paytm-HDFC-086399892-UPI",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9202
+ },
+ {
+  "source": "public",
+  "text": "ECS EMI 474661",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.9878
+ },
+ {
+  "source": "public",
+  "text": "bought clothes online from Max Fashion",
+  "category": "Shopping",
+  "model": "Shopping",
+  "confidence": 0.9902
+ },
+ {
+  "source": "public",
+  "text": "purchased prescription at 1mg Pharmacy",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.9557
+ },
+ {
+  "source": "public",
+  "text": "Barbeque Nation",
+  "category": "Food",
+  "model": "Food",
+  "confidence": 0.8634
+ },
+ {
+  "source": "public",
+  "text": "kids class fee paid to Sportskids Academy",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.9523
+ },
+ {
+  "source": "public",
+  "text": "ACH/TP ACH Apple Music 6851882729",
+  "category": "Entertainment",
+  "model": "Entertainment",
+  "confidence": 0.8805
+ },
+ {
+  "source": "public",
+  "text": "Columbia Asia GURGAON IN",
+  "category": "Health",
+  "model": "Shopping",
+  "confidence": 0.2817
+ },
+ {
+  "source": "public",
+  "text": "Ola Cabs DELHI IN",
+  "category": "Transport",
+  "model": "Transport",
+  "confidence": 0.9491
+ },
+ {
+  "source": "public",
+  "text": "EMI Jawed Habib",
+  "category": "Other",
+  "model": "Other",
+  "confidence": 0.995
+ },
+ {
+  "source": "public",
+  "text": "school van fee for Sportskids Academy",
+  "category": "Education",
+  "model": "Education",
+  "confidence": 0.998
+ },
+ {
+  "source": "public",
+  "text": "Practo Consultation PUNE IN",
+  "category": "Health",
+  "model": "Health",
+  "confidence": 0.5519
+ }
+]

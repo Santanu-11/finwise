@@ -1,4 +1,316 @@
 @import "tailwindcss";
 
+/* Anek Latin by Ek Type (license in fonts/OFL.txt). Its width can be changed
+   as well as its weight: headlines use the wide end, everything else the middle. */
+@font-face {
+  font-family: "Anek Latin";
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url("./fonts/anek-latin.woff2") format("woff2");
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+@font-face {
+  font-family: "Anek Latin"; /* also holds the ₹ sign */
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url("./fonts/anek-latin-ext.woff2") format("woff2");
+  unicode-range: U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113;
+}
 
+/* Dark mode follows a class, so people can choose it themselves. See lib/theme.ts. */
+@custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * Every color has a role here, once for light and once for dark. The hues come
+ * from Indian banknotes: magenta (2000), marigold (200), turquoise (50).
+ * Colors for spending categories are in lib/categoryColor.ts.
+ */
+:root {
+  color-scheme: light;
+  --canvas: #edf4f3;
+  --surface: #ffffff;
+  --field: #ffffff;
+  --hover: #dfebea;
+  --track: #d5e3e2;
+  --line: #d3e1e0;
+  --line-strong: #78979a;
+  --ink: #05303a;
+  --body: #23474f;
+  --muted: #4c6a70;
+  --action: #b5125f;
+  --action-hover: #960d4d;
+  --action-off: #5f7579;
+  --on-action: #ffffff;
+  --link: #00697b;
+  --sun: #ffc233;
+  --good: #0a6248;
+  --good-soft: #e0f5ec;
+  --good-line: #a5dcc6;
+  --good-fill: #12a277;
+  --warn: #855000;
+  --warn-fill: #f5a800;
+  --bad: #b3310f;
+  --bad-soft: #fdeae4;
+  --bad-line: #f3bba9;
+  --bad-fill: #dd451c;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #04222a;
+  --surface: #0a303a;
+  --field: #06272f;
+  --hover: #134250;
+  --track: #1a4a57;
+  --line: #17434f;
+  --line-strong: #4a7985;
+  --ink: #ecf7f6;
+  --body: #cbdfe0;
+  --muted: #9dbabf;
+  --action: #cf1f74;
+  --action-hover: #b51763;
+  --action-off: #4d6b73;
+  --on-action: #ffffff;
+  --link: #66d6e6;
+  --sun: #ffc233;
+  --good: #7be0bd;
+  --good-soft: #0b3f38;
+  --good-line: #1b6455;
+  --good-fill: #1fb98a;
+  --warn: #ffd166;
+  --warn-fill: #f5a800;
+  --bad: #ffab92;
+  --bad-soft: #4a2219;
+  --bad-line: #84402d;
+  --bad-fill: #f0643c;
+}
+
+@theme inline {
+  --font-sans: "Anek Latin", ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-field: var(--field);
+  --color-hover: var(--hover);
+  --color-track: var(--track);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-action: var(--action);
+  --color-action-hover: var(--action-hover);
+  --color-action-off: var(--action-off);
+  --color-on-action: var(--on-action);
+  --color-link: var(--link);
+  --color-sun: var(--sun);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-good-line: var(--good-line);
+  --color-good-fill: var(--good-fill);
+  --color-warn: var(--warn);
+  --color-warn-fill: var(--warn-fill);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-bad-line: var(--bad-line);
+  --color-bad-fill: var(--bad-fill);
+}
+
+@layer base {
+  body {
+    overflow-wrap: break-word;
+    font-size: 1.0625rem; /* Anek Latin looks smaller than most fonts at the same size */
+  }
+  button,
+  select,
+  [type="checkbox"],
+  [type="radio"] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 2px;
+  }
+}
+
+/* Headlines and large amounts */
+@utility wide {
+  font-stretch: 125%;
+  letter-spacing: -0.02em;
+}
+
+/* A headline that opens up like a river. Used once, on the landing page. */
+@utility widen {
+  animation: widen 1.4s cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+@keyframes widen {
+  from {
+    font-stretch: 75%;
+    letter-spacing: -0.05em;
+  }
+}
+
+/* Drops that travel along a stream. The dash pattern repeats every 40 units. */
+@utility flow {
+  stroke-dasharray: 1 39;
+  animation: flow var(--flow-time, 2s) linear infinite;
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@utility wave {
+  animation: wave 4s linear infinite;
+}
+@keyframes wave {
+  to {
+    transform: translateX(-60px);
+  }
+}
+
+@utility skeleton {
+  border-radius: 1rem;
+  background: linear-gradient(100deg, var(--track) 35%, var(--hover) 50%, var(--track) 65%) 0 0 / 300% 100%;
+  animation: skeleton 1.6s ease-in-out infinite;
+}
+@keyframes skeleton {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+@utility slider {
+  --thumb: 2rem;
+  appearance: none;
+  height: var(--thumb);
+  border-radius: 999px;
+  background: transparent;
+  cursor: grab;
+  &:active {
+    cursor: grabbing;
+  }
+  &::-webkit-slider-runnable-track {
+    height: 0.75rem;
+    border-radius: 999px;
+    background: linear-gradient(to right, #e0218a var(--at), var(--track) var(--at));
+  }
+  &::-moz-range-track {
+    height: 0.75rem;
+    border-radius: 999px;
+    background: linear-gradient(to right, #e0218a var(--at), var(--track) var(--at));
+  }
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: var(--thumb);
+    height: var(--thumb);
+    margin-top: -0.625rem;
+    border: 5px solid #e0218a;
+    border-radius: 999px;
+    background: #fff;
+    transition: transform 0.2s;
+  }
+  &::-moz-range-thumb {
+    width: var(--thumb);
+    height: var(--thumb);
+    box-sizing: border-box;
+    border: 5px solid #e0218a;
+    border-radius: 999px;
+    background: #fff;
+  }
+  &:active::-webkit-slider-thumb {
+    transform: scale(1.2);
+  }
+}
+
+/* A checkbox that looks like a switch */
+@utility switch {
+  appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 3.25rem;
+  height: 1.875rem;
+  border-radius: 999px;
+  background: var(--line-strong);
+  transition: background-color 0.25s;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0.25rem auto auto 0.25rem;
+    width: 1.375rem;
+    height: 1.375rem;
+    border-radius: 999px;
+    background: #fff;
+    transition: transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+  &:checked {
+    background: var(--good-fill);
+  }
+  &:checked::before {
+    transform: translateX(1.375rem);
+  }
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+/* One short shake, for a budget that has just been passed. */
+@utility nudge {
+  animation: nudge 0.45s ease-out;
+}
+@keyframes nudge {
+  25% {
+    transform: translateX(5px);
+  }
+  50% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(2px);
+  }
+}
+
+/* Dialogs grow out of the page */
+dialog {
+  transition: opacity 0.25s, transform 0.35s cubic-bezier(0.2, 1.2, 0.3, 1);
+}
+dialog::backdrop {
+  background: rgb(2 24 30 / 0.55);
+  backdrop-filter: blur(3px);
+  transition: opacity 0.25s;
+}
+@starting-style {
+  dialog[open] {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+  dialog[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+/* The theme button uncovers the new theme in a circle. See ThemeToggle.tsx. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* People who asked their device for less motion get none of the above. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
